@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" role="img">
+<defs>
+  <filter id="sh" x="-20%" y="-20%" width="140%" height="140%"><feDropShadow dx="0" dy="14" stdDeviation="14" flood-color="#1E1B16" flood-opacity=".16"/></filter>
+  <pattern id="grain" width="28" height="28" patternUnits="userSpaceOnUse"><circle cx="4" cy="6" r="1.2" fill="#1E1B16" opacity=".10"/><circle cx="20" cy="19" r="1" fill="#1E1B16" opacity=".08"/></pattern>
+  
+</defs>
+<rect width="800" height="800" fill="#E9DFCE"/>
+<rect width="800" height="800" fill="url(#grain)"/>
+
+<circle cx="560" cy="285" r="205" fill="#D9A441" opacity=".4"/>
+<path d="M0 650 C220 610 540 710 800 625 L800 800 L0 800Z" fill="#E3D4BC"/>
+<g filter="url(#sh)">
+  <rect x="326" y="180" width="160" height="70" rx="18" fill="#1E1B16"/>
+  <path d="M310 245 L500 245 L520 670 Q405 700 290 670 Z" fill="#6B3E26"/>
+  <path d="M338 300 L472 300 L480 610 Q405 632 330 610 Z" fill="#2B1A13" opacity=".85"/>
+  <rect x="320" y="400" width="170" height="130" rx="8" fill="#F5EFE3"/>
+  <text x="405" y="452" text-anchor="middle" font-family="Georgia,serif" font-size="38" fill="#1E1B16" font-weight="700">FARO</text>
+  <text x="405" y="486" text-anchor="middle" font-family="Arial,sans-serif" font-size="13" letter-spacing="4" fill="#5E574B">COLD BREW</text>
+  <path d="M405 500 L405 530" stroke="#B5532A" stroke-width="4"/>
+</g>
+<g opacity=".85"><rect x="530" y="540" width="86" height="130" rx="12" fill="#DCE6E1"/><path d="M543 590 L603 590 L603 662 Q573 674 543 662Z" fill="#6B3E26"/><rect x="540" y="545" width="66" height="18" rx="7" fill="#F5EFE3"/></g>
+<g transform="translate(180 690) rotate(-10) scale(1.0)"><ellipse rx="30" ry="20" fill="#3B2418"/><path d="M-22 0 C-8 -12 8 12 22 0" fill="none" stroke="#F5EFE3" stroke-width="4" stroke-linecap="round" opacity=".8"/></g><g transform="translate(240 650) rotate(20) scale(0.8)"><ellipse rx="30" ry="20" fill="#5B3A27"/><path d="M-22 0 C-8 -12 8 12 22 0" fill="none" stroke="#F5EFE3" stroke-width="4" stroke-linecap="round" opacity=".8"/></g>
+
+</svg>

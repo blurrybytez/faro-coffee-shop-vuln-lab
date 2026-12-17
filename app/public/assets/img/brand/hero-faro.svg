@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 760" role="img">
+<defs>
+  <filter id="sh" x="-20%" y="-20%" width="140%" height="140%"><feDropShadow dx="0" dy="16" stdDeviation="16" flood-color="#1E1B16" flood-opacity=".18"/></filter>
+  <pattern id="dots" width="26" height="26" patternUnits="userSpaceOnUse"><circle cx="4" cy="4" r="1.4" fill="#1E1B16" opacity=".12"/></pattern>
+</defs>
+<rect width="900" height="760" rx="36" fill="#D9C7AA"/>
+<rect width="900" height="760" rx="36" fill="url(#dots)"/>
+<circle cx="670" cy="215" r="190" fill="#D9A441" opacity=".68"/>
+<path d="M0 560 C220 500 590 640 900 520 L900 760 L0 760Z" fill="#1F4E4A"/>
+<path d="M0 620 C250 580 610 690 900 590 L900 760 L0 760Z" fill="#173A37"/>
+<g filter="url(#sh)">
+  <path d="M170 250 L318 250 L338 590 Q244 620 150 590 Z" fill="#B5532A"/>
+  <path d="M170 250 L318 250 L323 312 Q244 334 165 312 Z" fill="#8F3E1F"/>
+  <rect x="201" y="365" width="86" height="112" rx="8" fill="#F5EFE3"/>
+  <text x="244" y="415" text-anchor="middle" font-family="Georgia,serif" font-size="22" fill="#1E1B16" font-weight="700">FARO</text>
+  <text x="244" y="439" text-anchor="middle" font-family="Arial,sans-serif" font-size="9" letter-spacing="2.5" fill="#5E574B">ALTURA</text>
+</g>
+<g filter="url(#sh)">
+  <ellipse cx="555" cy="566" rx="238" ry="44" fill="#F5EFE3" opacity=".92"/>
+  <ellipse cx="555" cy="554" rx="200" ry="31" fill="#D7C3A6"/>
+  <path d="M385 345 Q390 545 555 556 Q720 545 725 345 Z" fill="#F8F4EC"/>
+  <ellipse cx="555" cy="345" rx="170" ry="42" fill="#FFFFFF"/>
+  <ellipse cx="555" cy="350" rx="141" ry="30" fill="#5B3A27"/>
+  <path d="M720 380 Q830 370 814 460 Q796 532 696 505" fill="none" stroke="#F8F4EC" stroke-width="38" stroke-linecap="round"/>
+  <g fill="#B5532A" opacity=".6"><circle cx="455" cy="455" r="4"/><circle cx="490" cy="500" r="3"/><circle cx="620" cy="470" r="4"/><circle cx="575" cy="512" r="3"/><circle cx="670" cy="445" r="3"/></g>
+</g>
+<g fill="none" stroke="#F5EFE3" stroke-width="8" stroke-linecap="round" opacity=".6">
+  <path d="M505 255 Q525 215 505 178"/><path d="M580 245 Q602 200 580 160"/>
+</g>
+<g transform="translate(700 610) rotate(18)"><ellipse rx="34" ry="22" fill="#3B2418"/><path d="M-24 0 C-8 -12 8 12 24 0" fill="none" stroke="#F5EFE3" stroke-width="4" opacity=".8"/></g>
+<g transform="translate(760 655) rotate(-18)"><ellipse rx="30" ry="20" fill="#5B3A27"/><path d="M-21 0 C-7 -10 7 10 21 0" fill="none" stroke="#F5EFE3" stroke-width="4" opacity=".7"/></g>
+<g transform="translate(385 640) rotate(-28)"><ellipse rx="30" ry="20" fill="#3B2418"/><path d="M-21 0 C-7 -10 7 10 21 0" fill="none" stroke="#F5EFE3" stroke-width="4" opacity=".7"/></g>
+</svg>

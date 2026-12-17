@@ -1,0 +1,12 @@
+.git
+.gitignore
+docs
+tests
+exploits
+README.md
+Makefile
+app/storage
+app/public/uploads
+app/tests
+**/__pycache__
+*.pyc

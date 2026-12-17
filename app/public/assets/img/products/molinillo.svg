@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" role="img">
+<defs>
+  <filter id="sh" x="-20%" y="-20%" width="140%" height="140%"><feDropShadow dx="0" dy="14" stdDeviation="14" flood-color="#1E1B16" flood-opacity=".16"/></filter>
+  <pattern id="grain" width="28" height="28" patternUnits="userSpaceOnUse"><circle cx="4" cy="6" r="1.2" fill="#1E1B16" opacity=".10"/><circle cx="20" cy="19" r="1" fill="#1E1B16" opacity=".08"/></pattern>
+  
+</defs>
+<rect width="800" height="800" fill="#E8E1D0"/>
+<rect width="800" height="800" fill="url(#grain)"/>
+
+<circle cx="270" cy="270" r="190" fill="#9FB9B0" opacity=".5"/>
+<path d="M0 655 C220 610 540 710 800 630 L800 800 L0 800Z" fill="#E3D4BC"/>
+<g filter="url(#sh)">
+  <rect x="270" y="360" width="260" height="260" rx="24" fill="#B5532A"/>
+  <rect x="290" y="390" width="220" height="190" rx="14" fill="#8F3E1F"/>
+  <rect x="330" y="250" width="140" height="130" rx="20" fill="#6B3E26"/>
+  <rect x="500" y="190" width="160" height="18" rx="9" fill="#1E1B16" transform="rotate(18 500 190)"/>
+  <circle cx="660" cy="235" r="28" fill="#D9A441"/>
+  <circle cx="660" cy="235" r="12" fill="#1E1B16"/>
+  <rect x="372" y="470" width="56" height="70" rx="8" fill="#F5EFE3"/>
+  <text x="400" y="515" text-anchor="middle" font-family="Georgia,serif" font-size="22" fill="#1E1B16" font-weight="700">F</text>
+  <circle cx="610" cy="500" r="22" fill="#D9A441"/>
+</g>
+<g transform="translate(190 660) rotate(25) scale(1.0)"><ellipse rx="30" ry="20" fill="#3B2418"/><path d="M-22 0 C-8 -12 8 12 22 0" fill="none" stroke="#F5EFE3" stroke-width="4" stroke-linecap="round" opacity=".8"/></g><g transform="translate(645 660) rotate(-20) scale(0.9)"><ellipse rx="30" ry="20" fill="#5B3A27"/><path d="M-22 0 C-8 -12 8 12 22 0" fill="none" stroke="#F5EFE3" stroke-width="4" stroke-linecap="round" opacity=".8"/></g>
+
+</svg>

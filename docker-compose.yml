@@ -1,0 +1,43 @@
+services:
+  web:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    environment:
+      APP_PROFILE: ${APP_PROFILE:-vulnerable}
+      DB_HOST: db
+      DB_PORT: 3306
+      DB_DATABASE: faro_store
+      DB_USERNAME: faro
+      DB_PASSWORD: faro
+    ports:
+      - "127.0.0.1:${APP_PORT:-8080}:80"
+    depends_on:
+      db:
+        condition: service_healthy
+    restart: unless-stopped
+    labels:
+      com.faro-store.profile: ${APP_PROFILE:-vulnerable}
+
+  db:
+    image: mysql:8.4
+    command:
+      - --character-set-server=utf8mb4
+      - --collation-server=utf8mb4_unicode_ci
+    environment:
+      MYSQL_DATABASE: faro_store
+      MYSQL_USER: faro
+      MYSQL_PASSWORD: faro
+      MYSQL_ROOT_PASSWORD: faro-root
+    volumes:
+      - db_data:/var/lib/mysql
+    healthcheck:
+      test: ["CMD", "mysqladmin", "ping", "-h", "127.0.0.1", "-uroot", "-pfaro-root"]
+      interval: 3s
+      timeout: 5s
+      retries: 40
+      start_period: 15s
+    restart: unless-stopped
+
+volumes:
+  db_data:

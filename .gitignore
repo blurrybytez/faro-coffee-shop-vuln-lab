@@ -1,0 +1,17 @@
+# Python
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Files generated at runtime
+app/public/uploads/imports/*
+app/public/uploads/products/*
+app/storage/imports/*
+!app/public/uploads/imports/.gitkeep
+!app/public/uploads/products/.gitkeep
+!app/storage/imports/.gitkeep
+
+# Local test artifacts
+tests/__pycache__/
+tests/.artifacts/
+*.log

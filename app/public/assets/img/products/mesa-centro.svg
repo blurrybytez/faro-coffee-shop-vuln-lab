@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" role="img">
+<defs>
+  <filter id="sh" x="-20%" y="-20%" width="140%" height="140%"><feDropShadow dx="0" dy="14" stdDeviation="14" flood-color="#1E1B16" flood-opacity=".16"/></filter>
+  <pattern id="grain" width="28" height="28" patternUnits="userSpaceOnUse"><circle cx="4" cy="6" r="1.2" fill="#1E1B16" opacity=".10"/><circle cx="20" cy="19" r="1" fill="#1E1B16" opacity=".08"/></pattern>
+  
+</defs>
+<rect width="800" height="800" fill="#ECE2D2"/>
+<rect width="800" height="800" fill="url(#grain)"/>
+
+<circle cx="400" cy="320" r="240" fill="#9FB9B0" opacity=".45"/>
+<path d="M0 660 C220 630 560 700 800 640 L800 800 L0 800Z" fill="#D8CBB7"/>
+<g filter="url(#sh)">
+  <ellipse cx="400" cy="470" rx="285" ry="92" fill="#8F5B33"/>
+  <ellipse cx="400" cy="448" rx="285" ry="92" fill="#B97A48"/>
+  <path d="M250 515 L300 660" stroke="#6B3E26" stroke-width="36" stroke-linecap="round"/>
+  <path d="M550 515 L500 660" stroke="#6B3E26" stroke-width="36" stroke-linecap="round"/>
+  <path d="M400 540 L400 675" stroke="#7A492D" stroke-width="34" stroke-linecap="round"/>
+  <g>
+    <path d="M355 425 Q330 350 400 300 Q470 350 445 425 Z" fill="#F5EFE3"/>
+    <path d="M400 300 Q405 250 450 235" fill="none" stroke="#1F4E4A" stroke-width="8" stroke-linecap="round"/>
+    <path d="M425 265 Q485 240 495 285 Q455 305 425 265Z" fill="#1F4E4A"/>
+    <path d="M395 280 Q340 250 325 295 Q365 315 395 280Z" fill="#2E6B64"/>
+  </g>
+  <rect x="505" y="395" width="60" height="50" rx="8" fill="#D9A441" transform="rotate(8 505 395)"/>
+  <rect x="520" y="370" width="30" height="34" rx="6" fill="#B5532A"/>
+</g>
+
+</svg>

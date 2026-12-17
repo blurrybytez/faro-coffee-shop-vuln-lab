@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" role="img">
+<defs>
+  <filter id="sh" x="-20%" y="-20%" width="140%" height="140%"><feDropShadow dx="0" dy="14" stdDeviation="14" flood-color="#1E1B16" flood-opacity=".16"/></filter>
+  <pattern id="grain" width="28" height="28" patternUnits="userSpaceOnUse"><circle cx="4" cy="6" r="1.2" fill="#1E1B16" opacity=".10"/><circle cx="20" cy="19" r="1" fill="#1E1B16" opacity=".08"/></pattern>
+  
+</defs>
+<rect width="800" height="800" fill="#E9DFCE"/>
+<rect width="800" height="800" fill="url(#grain)"/>
+
+<circle cx="400" cy="340" r="230" fill="#9FB9B0" opacity=".45"/>
+<path d="M0 660 C220 630 560 700 800 640 L800 800 L0 800Z" fill="#D8CBB7"/>
+<g filter="url(#sh)">
+  <rect x="215" y="350" width="370" height="275" rx="16" fill="#B5532A"/>
+  <rect x="190" y="285" width="420" height="92" rx="16" fill="#C96943"/>
+  <rect x="365" y="285" width="70" height="340" fill="#D9A441"/>
+  <path d="M400 290 Q320 180 270 245 Q310 305 400 290Z" fill="#D9A441"/>
+  <path d="M400 290 Q480 180 530 245 Q490 305 400 290Z" fill="#E5B65A"/>
+  <circle cx="400" cy="292" r="28" fill="#F5EFE3"/>
+  <rect x="300" y="465" width="200" height="86" rx="10" fill="#F5EFE3"/>
+  <text x="400" y="503" text-anchor="middle" font-family="Georgia,serif" font-size="26" fill="#1E1B16" font-weight="700">PARA TI</text>
+  <text x="400" y="530" text-anchor="middle" font-family="Arial,sans-serif" font-size="12" letter-spacing="3" fill="#5E574B">CON CARIÑO</text>
+</g>
+
+</svg>
