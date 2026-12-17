@@ -59,6 +59,5 @@ Result in the patched version (`--base-url http://127.0.0.1:8081`): exit code `1
 ## 5. Pending outside this verification
 
 - Demo video.
-- Publishing the repository on GitHub (the landing points to `github.com/blurrybytez/faro-labs`).
 - Faro Hub and Faro Reports.
 - OSS audit and coordinated disclosure.

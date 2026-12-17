@@ -51,7 +51,7 @@ The `admin@faro.test` account is the one affected by the legacy authentication m
 ## Repository layout
 
 ```text
-faro-labs/
+faro-coffee-shop-vuln-lab/
 ├── Dockerfile, docker-compose.yml, Makefile
 ├── docker/                      # Apache vhost, php.ini, entrypoint
 ├── app/
